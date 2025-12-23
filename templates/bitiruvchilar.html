@@ -1,0 +1,8 @@
+<h1>Bitiruvchi studentlar (3-kurs va yuqori)</h1>
+<ul>
+{% for student in students %}
+    <li>{{ student.ism }} - Yosh: {{ student.yosh }}, Kurs: {{ student.kurs }}</li>
+{% empty %}
+    <li>Bitiruvchi studentlar mavjud emas</li>
+{% endfor %}
+</ul>

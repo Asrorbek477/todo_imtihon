@@ -1,0 +1,12 @@
+<h1>Bajarilmagan rejalar</h1>
+<ul>
+{% for reja in rejalar %}
+    <li>
+        {{ reja.sarlavha }} ({{ reja.student.ism }}) - {{ reja.sana }} - Bajarilmadi -
+        <a href="/rejalar/ochirish/{{ reja.id }}/">O'chirish</a>
+    </li>
+{% empty %}
+    <li>Hali bajarilmagan reja mavjud emas</li>
+{% endfor %}
+</ul>
+<a href="/yangi-reja/">Yangi reja qo'shish</a>

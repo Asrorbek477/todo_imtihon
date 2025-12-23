@@ -1,0 +1,8 @@
+<h1>Studentlar ro'yxati</h1>
+<ul>
+{% for student in students %}
+    <li>{{ student.ism }} - Yosh: {{ student.yosh }}, Kurs: {{ student.kurs }}</li>
+{% empty %}
+    <li>Hech qanday student yo'q</li>
+{% endfor %}
+</ul>

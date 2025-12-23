@@ -1,0 +1,13 @@
+<h1>Rejalar</h1>
+<ul>
+{% for reja in rejalar %}
+    <li>
+        {{ reja.sarlavha }} ({{ reja.student.ism }}) - {{ reja.sana }} -
+        {% if reja.bajarildi %}Bajarildi{% else %}Bajarilmadi{% endif %} -
+        <a href="/rejalar/ochirish/{{ reja.id }}/">O'chirish</a>
+    </li>
+{% empty %}
+    <li>Rejalar mavjud emas</li>
+{% endfor %}
+</ul>
+<a href="/yangi-reja/">Yangi reja qo'shish</a>
